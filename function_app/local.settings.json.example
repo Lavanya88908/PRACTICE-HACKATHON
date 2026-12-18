@@ -1,0 +1,18 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "SERVICEBUS_CONNECTION__fullyQualifiedNamespace": "<servicebus-namespace>.servicebus.windows.net",
+    "AZURE_STORAGE_ACCOUNT": "<lake-storage-account>",
+    "BRONZE_CONTAINER": "bronze",
+    "SILVER_CONTAINER": "silver",
+    "GOLD_CONTAINER": "gold",
+    "QUARANTINE_CONTAINER": "quarantine",
+    "CONTROL_CONTAINER": "control",
+    "PROCESSING_QUEUE": "chronos-processing",
+    "PIPELINE_LOCK_WAIT_SECONDS": "300",
+    "PIPELINE_LOCK_LEASE_SECONDS": "60",
+    "SERVICEBUS_MAX_DELIVERY_COUNT": "5"
+  }
+}
