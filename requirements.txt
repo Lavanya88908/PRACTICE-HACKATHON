@@ -1,0 +1,8 @@
+# Initial shared dependencies for Python 3.12
+azure-functions>=1.20,<2
+azure-identity>=1.17,<2
+azure-storage-blob>=12.20,<13
+pandas>=2.2,<3
+pyarrow>=16
+python-dotenv>=1,<2
+pytest>=8,<10

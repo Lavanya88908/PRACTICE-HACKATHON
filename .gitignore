@@ -221,3 +221,50 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# PRACTICE-HACKATHON local inputs and generated artifacts
+/data/*
+!/data/.gitkeep
+*.csv
+*.csv.gz
+*.zip
+*.parquet
+*.avro
+*.orc
+outputs/
+output/
+generated/
+batches/
+bronze/
+quarantine/
+artifacts/
+.python_packages/
+.venv*/
+.vscode/
+
+# Local configuration and credentials
+.env.*
+*.env
+!.env.example
+local.settings*.json
+.azure/
+.aws/
+.credentials/
+credentials
+*credentials*.json
+*secrets*.json
+secrets/
+*.pem
+*.key
+*.pfx
+*.p12
+*.publishsettings
+*.pubxml.user
+
+# Terraform local files (keep the provider lock file)
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfvars.json
+*.tfplan
